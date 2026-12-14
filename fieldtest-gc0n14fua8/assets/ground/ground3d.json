@@ -1,0 +1,39 @@
+{
+ "slot": 1024,
+ "grid": 4,
+ "slots": [
+  "dirt",
+  "sand",
+  "mulch",
+  "gravel",
+  "brick_paving",
+  "concrete",
+  "lawn",
+  "lawn_dead",
+  "grass_patchy",
+  "grass_tall",
+  "grass_flat",
+  "grass_medium",
+  "burnt",
+  "ejecta",
+  "asphalt"
+ ],
+ "repeatMM": [
+  600.0,
+  900.0,
+  600.0,
+  600.0,
+  2000.0,
+  2500.0,
+  600.0,
+  600.0,
+  600.0,
+  600.0,
+  700.0,
+  600.0,
+  600.0,
+  600.0,
+  3000.0
+ ],
+ "source": "Poly Haven photographs, full colour: tools/art/ground3d_textures.py"
+}

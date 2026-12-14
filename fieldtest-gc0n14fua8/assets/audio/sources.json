@@ -1,0 +1,899 @@
+{
+ "sfx.satchel_fuse.wav": {
+  "origin": "stock",
+  "title": "Clock-ticking-Turning-3-www.FesliyanStudios.com",
+  "license": "CC-BY 3.0",
+  "author": "www.FesliyanStudios.com",
+  "url": "www.FesliyanStudios.com"
+ },
+ "sfx.engine_jeep.wav": {
+  "origin": "stock",
+  "title": "Car-Driving-B2-www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com"
+ },
+ "sfx.engine_tank.wav": {
+  "origin": "stock",
+  "title": "soundscrate-tankengine-loop",
+  "license": "CC0"
+ },
+ "sfx.engine_halftrack.wav": {
+  "origin": "stock",
+  "title": "soundscrate-car-engine-rev",
+  "license": "CC0"
+ },
+ "sfx.engine_truck.wav": {
+  "origin": "stock",
+  "title": "soundscrate-car-enginerev1",
+  "license": "CC0"
+ },
+ "sfx.flame_loop.wav": {
+  "origin": "stock",
+  "title": "a-shot-from-a-flamethrower-we-burn-everything-out",
+  "license": "CC0"
+ },
+ "sfx.flame_hit.wav": {
+  "origin": "stock",
+  "title": "SoundsCrate-Indoor_Fire_8",
+  "license": "CC0"
+ },
+ "sfx.chopper.wav": {
+  "origin": "stock",
+  "title": "soundscrate-helicopterloop2",
+  "license": "CC0"
+ },
+ "sfx.zombie_groan.0.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.zombie_groan.1.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.zombie_groan.2.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.zombie_groan.3.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.zombie_claw.0.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.zombie_claw.1.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.zombie_claw.2.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.zombie_rise.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.acid_spray.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.blower_burst.wav": {
+  "origin": "made",
+  "title": "synthesised (tools/extract/zombie_sounds.py)"
+ },
+ "sfx.engine_ifv.wav": {
+  "origin": "stock",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "title": "Car-Driving-B2-www.fesliyanstudios.com"
+ },
+ "sfx.grass_fire.wav": {
+  "origin": "stock",
+  "title": "soundscrate-fire",
+  "license": "CC0"
+ },
+ "sfx.engine_aa.wav": {
+  "origin": "stock",
+  "title": "soundscrate-tankengine-loop",
+  "license": "CC0"
+ },
+ "sfx.engine_dozer.wav": {
+  "origin": "stock",
+  "title": "soundscrate-tankengine-loop",
+  "license": "CC0"
+ },
+ "sfx.chopper_heavy.wav": {
+  "origin": "stock",
+  "title": "soundscrate-helicopter",
+  "license": "CC0"
+ },
+ "sfx.rifle.0.ogg": {
+  "origin": "stock",
+  "title": "5.56-AR15-Single-Far-GunShot-A-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.rifle.1.ogg": {
+  "origin": "stock",
+  "title": "5.56-AR15-Single-Far-GunShot-B-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.rifle.2.ogg": {
+  "origin": "stock",
+  "title": "5.56-AR15-Single-Far-GunShot-C-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.mg.0.ogg": {
+  "origin": "stock",
+  "title": "Rifle-Automatic-Fire-E-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.mg.1.ogg": {
+  "origin": "stock",
+  "title": "Rifle-Automatic-Fire-E-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.mg.2.ogg": {
+  "origin": "stock",
+  "title": "Rifle-Automatic-Fire-E-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.hmg.0.ogg": {
+  "origin": "stock",
+  "title": "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.hmg.1.ogg": {
+  "origin": "stock",
+  "title": "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.hmg.2.ogg": {
+  "origin": "stock",
+  "title": "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.hmg.3.ogg": {
+  "origin": "stock",
+  "title": "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.sniper.ogg": {
+  "origin": "stock",
+  "title": "SoundsCrate-Gun_Shot_25",
+  "license": "CC0"
+ },
+ "sfx.carbine.ogg": {
+  "origin": "stock",
+  "title": "SoundsCrate-Gun_Shot_20",
+  "license": "CC0"
+ },
+ "sfx.mortar_launch.ogg": {
+  "origin": "stock",
+  "title": "mortar-fire sound dino",
+  "license": "CC0"
+ },
+ "sfx.mortar_whistle.ogg": {
+  "origin": "stock",
+  "title": "projectile-whistle",
+  "license": "CC0"
+ },
+ "sfx.explosion.0.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-bomb-explosion-1",
+  "license": "CC0"
+ },
+ "sfx.explosion.1.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-explosionboom1",
+  "license": "CC0"
+ },
+ "sfx.explosion_big.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-explosionboom4",
+  "license": "CC0"
+ },
+ "sfx.satchel_plant.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-shotgun-reload-02",
+  "license": "CC0"
+ },
+ "sfx.bullet_hit.ogg": {
+  "origin": "stock",
+  "title": "Plastic-Hit-A2-www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com"
+ },
+ "sfx.ricochet.0.ogg": {
+  "origin": "stock",
+  "title": "SOUNDSCRATE-Ricochet1",
+  "license": "CC0"
+ },
+ "sfx.ricochet.1.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-ricochetstone",
+  "license": "CC0"
+ },
+ "sfx.wall_crumble.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-collapse",
+  "license": "CC0"
+ },
+ "sfx.footsteps.0.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-footfall-gravel-step-1",
+  "license": "CC0"
+ },
+ "sfx.footsteps.1.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-footfall-gravel-step-4",
+  "license": "CC0"
+ },
+ "sfx.footsteps.2.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-footfall-gravel-step-6",
+  "license": "CC0"
+ },
+ "sfx.footsteps.3.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-footfall-gravel-step-7",
+  "license": "CC0"
+ },
+ "sfx.cannon.ogg": {
+  "origin": "stock",
+  "title": "shot-from-a-tank-gun",
+  "license": "CC0"
+ },
+ "sfx.autocannon.ogg": {
+  "origin": "stock",
+  "title": "20mm-autocannon-sound",
+  "license": "CC0"
+ },
+ "sfx.bazooka.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-rocket",
+  "license": "CC0"
+ },
+ "sfx.rocket_hit.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-bomb-explosion-1",
+  "license": "CC0"
+ },
+ "sfx.grenade_throw.ogg": {
+  "origin": "stock",
+  "title": "Reloading-Magazine-www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com"
+ },
+ "sfx.grenade_hit.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-bomb-explosion-1",
+  "license": "CC0"
+ },
+ "sfx.mine_hit.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-bomb-explosion-1",
+  "license": "CC0"
+ },
+ "sfx.vehicle_mg.ogg": {
+  "origin": "stock",
+  "title": "Rifle-Automatic-Fire-A-www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com"
+ },
+ "sfx.coax_mg.ogg": {
+  "origin": "stock",
+  "title": "SoundsCrate-Assault_Rifle_2",
+  "license": "CC0"
+ },
+ "sfx.smg.ogg": {
+  "origin": "stock",
+  "title": "SMG-Automatic-Fire-A-www.fesliyanstudios.com",
+  "license": "CC0",
+  "url": "www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com"
+ },
+ "sfx.bullet_hit_vehicle.ogg": {
+  "origin": "stock",
+  "title": "Plastic-Hit-A2-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.vehicle_hit.0.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-explosionboom3",
+  "license": "CC0"
+ },
+ "sfx.vehicle_hit.1.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-explosionboom2",
+  "license": "CC0"
+ },
+ "sfx.vehicle_destroyed.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-explosivedebris",
+  "license": "CC0"
+ },
+ "sfx.squash.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-blood-squish-02",
+  "license": "CC0"
+ },
+ "sfx.flame_begin.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-fire-blast-3",
+  "license": "CC0"
+ },
+ "sfx.flame_end.0.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-Fire_Woosh_9",
+  "license": "CC0"
+ },
+ "sfx.flame_end.1.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-Fire_Woosh_10",
+  "license": "CC0"
+ },
+ "sfx.plane.ogg": {
+  "origin": "stock",
+  "title": "small_airplane_long_flyby-Mike_Koenig-806755389",
+  "license": "CC-BY 3.0",
+  "author": "Mike_Koenig"
+ },
+ "sfx.air_raid.ogg": {
+  "origin": "stock",
+  "title": "Warning Siren-SoundBible.com-898272278 by snottyboy",
+  "license": "CC-BY 3.0",
+  "author": "snottyboy"
+ },
+ "sfx.field_gun.ogg": {
+  "origin": "stock",
+  "title": "shot-from-a-tank-gun",
+  "license": "CC0"
+ },
+ "sfx.pistol.ogg": {
+  "origin": "stock",
+  "title": "P226-9mm-Far-Single-Gunshot-B-www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com"
+ },
+ "sfx.shell_hit.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-bomb-explosion-1",
+  "license": "CC0"
+ },
+ "sfx.mine_lay.ogg": {
+  "origin": "stock",
+  "title": "soundscrate-gun-check-2",
+  "license": "CC0"
+ },
+ "sfx.mine_defuse.ogg": {
+  "origin": "stock",
+  "title": "Pistol-Cocking-C-www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com"
+ },
+ "sfx.claw_hit.ogg": {
+  "origin": "stock",
+  "title": "Plastic-Hit-A2-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.aa_gun.ogg": {
+  "origin": "stock",
+  "title": "universfield-cannon-shot-326182 autocannon pixabay",
+  "license": "CC0",
+  "author": "pixabay"
+ },
+ "ui.click.ogg": {
+  "origin": "stock",
+  "title": "Dry-Pistol-Gunfire-www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com"
+ },
+ "ui.victory.ogg": {
+  "origin": "stock",
+  "title": "freesound_community-success-fanfare-trumpets-6185",
+  "license": "CC0"
+ },
+ "ui.defeat.ogg": {
+  "origin": "stock",
+  "title": "universfield-failure-trumpet-242645",
+  "license": "CC0"
+ },
+ "ui.wave_start.ogg": {
+  "origin": "stock",
+  "title": "Warning Siren-SoundBible.com-898272278 by snottyboy",
+  "license": "CC-BY 3.0",
+  "author": "snottyboy",
+  "url": "Pixabay"
+ },
+ "ui.wave_clear.ogg": {
+  "origin": "stock",
+  "title": "freesound_community-success-fanfare-trumpets-6185",
+  "license": "CC0"
+ },
+ "music.title.ogg": {
+  "origin": "stock",
+  "title": "luis_humanoide-soldiers-march-289540",
+  "license": "CC0"
+ },
+ "sfx.footsteps_snow.0.ogg": {
+  "origin": "stock",
+  "license": "CC0",
+  "title": "SoundsCrate-Snow_Walking_Single_Step_1"
+ },
+ "sfx.footsteps_snow.1.ogg": {
+  "origin": "stock",
+  "license": "CC0",
+  "title": "SoundsCrate-Snow_Walking_Single_Step_2"
+ },
+ "sfx.shell_casing.0.ogg": {
+  "origin": "stock",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "title": "Shell-Hitting-Ground-A-www.fesliyanstudios.com"
+ },
+ "sfx.shell_casing.1.ogg": {
+  "origin": "stock",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0",
+  "title": "Shell-Hitting-Ground-D-www.fesliyanstudios.com"
+ },
+ "sfx.drill.ogg": {
+  "origin": "stock",
+  "license": "CC0",
+  "title": "soundscrate-drill-revving-01"
+ },
+ "vo.move.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.move.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.move.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.move.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.attack.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.attack.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.attack.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.attack.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.attack.4.ogg": {
+  "origin": "recorded"
+ },
+ "vo.attack.5.ogg": {
+  "origin": "recorded"
+ },
+ "vo.attack.6.ogg": {
+  "origin": "recorded"
+ },
+ "vo.pinned.ogg": {
+  "origin": "recorded"
+ },
+ "vo.death.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.death.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.death.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.death.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.death.4.ogg": {
+  "origin": "recorded"
+ },
+ "vo.death.5.ogg": {
+  "origin": "recorded"
+ },
+ "vo.death.6.ogg": {
+  "origin": "recorded"
+ },
+ "vo.death.7.ogg": {
+  "origin": "recorded"
+ },
+ "vo.barrage.ogg": {
+  "origin": "recorded"
+ },
+ "vo.satchel.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.satchel.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.under_fire.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.under_fire.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.man_down.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.man_down.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.man_down.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.man_down.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.hit.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.hit.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.hit.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.hit.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.spotted.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.spotted.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.spotted.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.broken.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.broken.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.broken.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.air_strike.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.air_strike.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.paras.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.paras.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.recon.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.recon.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.grenade.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.grenade.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.grenade.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.dig.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.dig.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.wire.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.wire.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.mine.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.mine.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.defuse.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.defuse.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.bombard.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.bombard.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.load.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.load.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.load.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.unload.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.unload.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.unload.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.mine_spotted.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.mine_spotted.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.paras_landed.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.paras_landed.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.rallied.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.rallied.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.reinforcements.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.reinforcements.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.resupplied.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.resupplied.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.resupplied.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.objective_lost.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.objective_lost.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.traps.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.traps.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.emplace.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.emplace.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.emplace.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.ladder.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.ladder.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.ladder.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.heal.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.heal.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.heal.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.repair.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.repair.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.repair.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.healed.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.healed.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.repaired.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.repaired.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.garrison.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.garrison.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.garrison.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.garrison.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.leave.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.leave.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.leave.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.hold_fire.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.hold_fire.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.hold_fire.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.guard.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.guard.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.patrol.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.patrol.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.burn.ogg": {
+  "origin": "recorded"
+ },
+ "sfx.mg.3.ogg": {
+  "origin": "stock",
+  "title": "Rifle-Automatic-Fire-E-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.mg.4.ogg": {
+  "origin": "stock",
+  "title": "Rifle-Automatic-Fire-E-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.mg.5.ogg": {
+  "origin": "stock",
+  "title": "Rifle-Automatic-Fire-E-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.hmg.4.ogg": {
+  "origin": "stock",
+  "title": "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "sfx.hmg.5.ogg": {
+  "origin": "stock",
+  "title": "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com",
+  "author": "www.fesliyanstudios.com",
+  "url": "www.fesliyanstudios.com",
+  "license": "CC-BY 3.0"
+ },
+ "vo.select.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.select.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.select.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.select.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.run.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.run.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.run.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.run.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.unload_at.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.unload_at.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.unload_at.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.unload_at.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.supply_drop.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.supply_drop.1.ogg": {
+  "origin": "recorded"
+ },
+ "vo.supply_drop.2.ogg": {
+  "origin": "recorded"
+ },
+ "vo.supply_drop.3.ogg": {
+  "origin": "recorded"
+ },
+ "vo.spied.0.ogg": {
+  "origin": "recorded"
+ },
+ "vo.spied.1.ogg": {
+  "origin": "recorded"
+ }
+}

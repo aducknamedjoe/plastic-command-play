@@ -1,0 +1,20 @@
+{
+ "sfx.engine_halftrack.wav": {
+  "loopStart": 1.15
+ },
+ "sfx.engine_ifv.wav": {
+  "loopStart": 3.2738
+ },
+ "sfx.engine_jeep.wav": {
+  "loopStart": 2.0
+ },
+ "sfx.engine_truck.wav": {
+  "loopStart": 0.96
+ },
+ "sfx.mortar_whistle.wav": {
+  "peak": 1.28
+ },
+ "sfx.plane.wav": {
+  "peak": 5.0278
+ }
+}
