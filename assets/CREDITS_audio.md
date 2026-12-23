@@ -1,0 +1,229 @@
+# Audio credits
+
+Written by `npm run audio:apply` from public/assets/audio/sources.json: do not edit by hand.
+
+## Stock sounds
+
+- `sfx.rifle` (sfx.rifle.0.ogg): "5.56-AR15-Single-Far-GunShot-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.rifle` (sfx.rifle.1.ogg): "5.56-AR15-Single-Far-GunShot-B-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.rifle` (sfx.rifle.2.ogg): "5.56-AR15-Single-Far-GunShot-C-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.mg` (sfx.mg.0.ogg): "Rifle-Automatic-Fire-E-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.mg` (sfx.mg.1.ogg): "Rifle-Automatic-Fire-E-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.mg` (sfx.mg.2.ogg): "Rifle-Automatic-Fire-E-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.mg` (sfx.mg.3.ogg): "Rifle-Automatic-Fire-E-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.mg` (sfx.mg.4.ogg): "Rifle-Automatic-Fire-E-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.mg` (sfx.mg.5.ogg): "Rifle-Automatic-Fire-E-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.hmg` (sfx.hmg.0.ogg): "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.hmg` (sfx.hmg.1.ogg): "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.hmg` (sfx.hmg.2.ogg): "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.hmg` (sfx.hmg.3.ogg): "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.hmg` (sfx.hmg.4.ogg): "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.hmg` (sfx.hmg.5.ogg): "Machine-Gun-Automatic-Fire-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.sniper` (sfx.sniper.ogg): "SoundsCrate-Gun_Shot_25" - CC0
+- `sfx.carbine` (sfx.carbine.ogg): "SoundsCrate-Gun_Shot_20" - CC0
+- `sfx.mortar_launch` (sfx.mortar_launch.ogg): "mortar-fire sound dino" - CC0
+- `sfx.mortar_whistle` (sfx.mortar_whistle.ogg): "projectile-whistle" - CC0
+- `sfx.explosion` (sfx.explosion.0.ogg): "soundscrate-bomb-explosion-1" - CC0
+- `sfx.explosion` (sfx.explosion.1.ogg): "soundscrate-explosionboom1" - CC0
+- `sfx.explosion_big` (sfx.explosion_big.ogg): "soundscrate-explosionboom4" - CC0
+- `sfx.satchel_plant` (sfx.satchel_plant.ogg): "soundscrate-shotgun-reload-02" - CC0
+- `sfx.satchel_fuse` (sfx.satchel_fuse.wav): "Clock-ticking-Turning-3-www.FesliyanStudios.com" by www.FesliyanStudios.com - CC-BY 3.0 - <www.FesliyanStudios.com>
+- `sfx.bullet_hit` (sfx.bullet_hit.ogg): "Plastic-Hit-A2-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.ricochet` (sfx.ricochet.0.ogg): "SOUNDSCRATE-Ricochet1" - CC0
+- `sfx.ricochet` (sfx.ricochet.1.ogg): "soundscrate-ricochetstone" - CC0
+- `sfx.wall_crumble` (sfx.wall_crumble.ogg): "soundscrate-collapse" - CC0
+- `sfx.footsteps` (sfx.footsteps.0.ogg): "soundscrate-footfall-gravel-step-1" - CC0
+- `sfx.footsteps` (sfx.footsteps.1.ogg): "soundscrate-footfall-gravel-step-4" - CC0
+- `sfx.footsteps` (sfx.footsteps.2.ogg): "soundscrate-footfall-gravel-step-6" - CC0
+- `sfx.footsteps` (sfx.footsteps.3.ogg): "soundscrate-footfall-gravel-step-7" - CC0
+- `sfx.cannon` (sfx.cannon.ogg): "shot-from-a-tank-gun" - CC0
+- `sfx.autocannon` (sfx.autocannon.ogg): "20mm-autocannon-sound" - CC0
+- `sfx.bazooka` (sfx.bazooka.ogg): "soundscrate-rocket" - CC0
+- `sfx.rocket_hit` (sfx.rocket_hit.ogg): "soundscrate-bomb-explosion-1" - CC0
+- `sfx.grenade_throw` (sfx.grenade_throw.ogg): "Reloading-Magazine-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.grenade_hit` (sfx.grenade_hit.ogg): "soundscrate-bomb-explosion-1" - CC0
+- `sfx.mine_hit` (sfx.mine_hit.ogg): "soundscrate-bomb-explosion-1" - CC0
+- `sfx.vehicle_mg` (sfx.vehicle_mg.ogg): "Rifle-Automatic-Fire-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.coax_mg` (sfx.coax_mg.ogg): "SoundsCrate-Assault_Rifle_2" - CC0
+- `sfx.smg` (sfx.smg.ogg): "SMG-Automatic-Fire-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC0 - <www.fesliyanstudios.com>
+- `sfx.bullet_hit_vehicle` (sfx.bullet_hit_vehicle.ogg): "Plastic-Hit-A2-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.vehicle_hit` (sfx.vehicle_hit.0.ogg): "soundscrate-explosionboom3" - CC0
+- `sfx.vehicle_hit` (sfx.vehicle_hit.1.ogg): "soundscrate-explosionboom2" - CC0
+- `sfx.vehicle_destroyed` (sfx.vehicle_destroyed.ogg): "soundscrate-explosivedebris" - CC0
+- `sfx.engine_jeep` (sfx.engine_jeep.wav): "Car-Driving-B2-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.engine_tank` (sfx.engine_tank.wav): "soundscrate-tankengine-loop" - CC0
+- `sfx.engine_halftrack` (sfx.engine_halftrack.wav): "soundscrate-car-engine-rev" - CC0
+- `sfx.engine_truck` (sfx.engine_truck.wav): "soundscrate-car-enginerev1" - CC0
+- `sfx.squash` (sfx.squash.ogg): "soundscrate-blood-squish-02" - CC0
+- `sfx.flame_begin` (sfx.flame_begin.ogg): "soundscrate-fire-blast-3" - CC0
+- `sfx.flame_loop` (sfx.flame_loop.wav): "a-shot-from-a-flamethrower-we-burn-everything-out" - CC0
+- `sfx.flame_end` (sfx.flame_end.0.ogg): "soundscrate-Fire_Woosh_9" - CC0
+- `sfx.flame_end` (sfx.flame_end.1.ogg): "soundscrate-Fire_Woosh_10" - CC0
+- `sfx.flame_hit` (sfx.flame_hit.wav): "SoundsCrate-Indoor_Fire_8" - CC0
+- `sfx.chopper` (sfx.chopper.wav): "soundscrate-helicopterloop2" - CC0
+- `sfx.plane` (sfx.plane.ogg): "small_airplane_long_flyby-Mike_Koenig-806755389" by Mike_Koenig - CC-BY 3.0
+- `sfx.air_raid` (sfx.air_raid.ogg): "Warning Siren-SoundBible.com-898272278 by snottyboy" by snottyboy - CC-BY 3.0
+- `sfx.field_gun` (sfx.field_gun.ogg): "shot-from-a-tank-gun" - CC0
+- `sfx.pistol` (sfx.pistol.ogg): "P226-9mm-Far-Single-Gunshot-B-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.shell_hit` (sfx.shell_hit.ogg): "soundscrate-bomb-explosion-1" - CC0
+- `sfx.engine_ifv` (sfx.engine_ifv.wav): "Car-Driving-B2-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.mine_lay` (sfx.mine_lay.ogg): "soundscrate-gun-check-2" - CC0
+- `sfx.mine_defuse` (sfx.mine_defuse.ogg): "Pistol-Cocking-C-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.claw_hit` (sfx.claw_hit.ogg): "Plastic-Hit-A2-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.grass_fire` (sfx.grass_fire.wav): "soundscrate-fire" - CC0
+- `sfx.drill` (sfx.drill.ogg): "soundscrate-drill-revving-01" - CC0
+- `sfx.footsteps_snow` (sfx.footsteps_snow.0.ogg): "SoundsCrate-Snow_Walking_Single_Step_1" - CC0
+- `sfx.footsteps_snow` (sfx.footsteps_snow.1.ogg): "SoundsCrate-Snow_Walking_Single_Step_2" - CC0
+- `sfx.shell_casing` (sfx.shell_casing.0.ogg): "Shell-Hitting-Ground-A-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.shell_casing` (sfx.shell_casing.1.ogg): "Shell-Hitting-Ground-D-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `sfx.engine_aa` (sfx.engine_aa.wav): "soundscrate-tankengine-loop" - CC0
+- `sfx.engine_dozer` (sfx.engine_dozer.wav): "soundscrate-tankengine-loop" - CC0
+- `sfx.chopper_heavy` (sfx.chopper_heavy.wav): "soundscrate-helicopter" - CC0
+- `sfx.aa_gun` (sfx.aa_gun.ogg): "universfield-cannon-shot-326182 autocannon pixabay" by pixabay - CC0
+- `ui.click` (ui.click.ogg): "Dry-Pistol-Gunfire-www.fesliyanstudios.com" by www.fesliyanstudios.com - CC-BY 3.0 - <www.fesliyanstudios.com>
+- `ui.victory` (ui.victory.ogg): "freesound_community-success-fanfare-trumpets-6185" - CC0
+- `ui.defeat` (ui.defeat.ogg): "universfield-failure-trumpet-242645" - CC0
+- `music.title` (music.title.ogg): "luis_humanoide-soldiers-march-289540" - CC0
+- `ui.wave_start` (ui.wave_start.ogg): "Warning Siren-SoundBible.com-898272278 by snottyboy" by snottyboy - CC-BY 3.0 - <Pixabay>
+- `ui.wave_clear` (ui.wave_clear.ogg): "freesound_community-success-fanfare-trumpets-6185" - CC0
+
+## Recorded for Plastic Command
+
+- `vo.select` (vo.select.0.ogg)
+- `vo.select` (vo.select.1.ogg)
+- `vo.select` (vo.select.2.ogg)
+- `vo.select` (vo.select.3.ogg)
+- `vo.move` (vo.move.0.ogg)
+- `vo.move` (vo.move.1.ogg)
+- `vo.move` (vo.move.2.ogg)
+- `vo.move` (vo.move.3.ogg)
+- `vo.attack` (vo.attack.0.ogg)
+- `vo.attack` (vo.attack.1.ogg)
+- `vo.attack` (vo.attack.2.ogg)
+- `vo.attack` (vo.attack.3.ogg)
+- `vo.attack` (vo.attack.4.ogg)
+- `vo.attack` (vo.attack.5.ogg)
+- `vo.attack` (vo.attack.6.ogg)
+- `vo.pinned` (vo.pinned.ogg)
+- `vo.death` (vo.death.0.ogg)
+- `vo.death` (vo.death.1.ogg)
+- `vo.death` (vo.death.2.ogg)
+- `vo.death` (vo.death.3.ogg)
+- `vo.death` (vo.death.4.ogg)
+- `vo.death` (vo.death.5.ogg)
+- `vo.death` (vo.death.6.ogg)
+- `vo.death` (vo.death.7.ogg)
+- `vo.barrage` (vo.barrage.ogg)
+- `vo.satchel` (vo.satchel.0.ogg)
+- `vo.satchel` (vo.satchel.1.ogg)
+- `vo.under_fire` (vo.under_fire.0.ogg)
+- `vo.under_fire` (vo.under_fire.1.ogg)
+- `vo.man_down` (vo.man_down.0.ogg)
+- `vo.man_down` (vo.man_down.1.ogg)
+- `vo.man_down` (vo.man_down.2.ogg)
+- `vo.man_down` (vo.man_down.3.ogg)
+- `vo.hit` (vo.hit.0.ogg)
+- `vo.hit` (vo.hit.1.ogg)
+- `vo.hit` (vo.hit.2.ogg)
+- `vo.hit` (vo.hit.3.ogg)
+- `vo.burn` (vo.burn.ogg)
+- `vo.spotted` (vo.spotted.0.ogg)
+- `vo.spotted` (vo.spotted.1.ogg)
+- `vo.spotted` (vo.spotted.2.ogg)
+- `vo.broken` (vo.broken.0.ogg)
+- `vo.broken` (vo.broken.1.ogg)
+- `vo.broken` (vo.broken.2.ogg)
+- `vo.air_strike` (vo.air_strike.0.ogg)
+- `vo.air_strike` (vo.air_strike.1.ogg)
+- `vo.paras` (vo.paras.0.ogg)
+- `vo.paras` (vo.paras.1.ogg)
+- `vo.recon` (vo.recon.0.ogg)
+- `vo.recon` (vo.recon.1.ogg)
+- `vo.grenade` (vo.grenade.0.ogg)
+- `vo.grenade` (vo.grenade.1.ogg)
+- `vo.grenade` (vo.grenade.2.ogg)
+- `vo.dig` (vo.dig.0.ogg)
+- `vo.dig` (vo.dig.1.ogg)
+- `vo.wire` (vo.wire.0.ogg)
+- `vo.wire` (vo.wire.1.ogg)
+- `vo.mine` (vo.mine.0.ogg)
+- `vo.mine` (vo.mine.1.ogg)
+- `vo.defuse` (vo.defuse.0.ogg)
+- `vo.defuse` (vo.defuse.1.ogg)
+- `vo.bombard` (vo.bombard.0.ogg)
+- `vo.bombard` (vo.bombard.1.ogg)
+- `vo.load` (vo.load.0.ogg)
+- `vo.load` (vo.load.1.ogg)
+- `vo.load` (vo.load.2.ogg)
+- `vo.unload` (vo.unload.0.ogg)
+- `vo.unload` (vo.unload.1.ogg)
+- `vo.unload` (vo.unload.2.ogg)
+- `vo.mine_spotted` (vo.mine_spotted.0.ogg)
+- `vo.mine_spotted` (vo.mine_spotted.1.ogg)
+- `vo.paras_landed` (vo.paras_landed.0.ogg)
+- `vo.paras_landed` (vo.paras_landed.1.ogg)
+- `vo.rallied` (vo.rallied.0.ogg)
+- `vo.rallied` (vo.rallied.1.ogg)
+- `vo.reinforcements` (vo.reinforcements.0.ogg)
+- `vo.reinforcements` (vo.reinforcements.1.ogg)
+- `vo.resupplied` (vo.resupplied.0.ogg)
+- `vo.resupplied` (vo.resupplied.1.ogg)
+- `vo.resupplied` (vo.resupplied.2.ogg)
+- `vo.objective_lost` (vo.objective_lost.0.ogg)
+- `vo.objective_lost` (vo.objective_lost.1.ogg)
+- `vo.traps` (vo.traps.0.ogg)
+- `vo.traps` (vo.traps.1.ogg)
+- `vo.emplace` (vo.emplace.0.ogg)
+- `vo.emplace` (vo.emplace.1.ogg)
+- `vo.emplace` (vo.emplace.2.ogg)
+- `vo.ladder` (vo.ladder.0.ogg)
+- `vo.ladder` (vo.ladder.1.ogg)
+- `vo.ladder` (vo.ladder.2.ogg)
+- `vo.heal` (vo.heal.0.ogg)
+- `vo.heal` (vo.heal.1.ogg)
+- `vo.heal` (vo.heal.2.ogg)
+- `vo.repair` (vo.repair.0.ogg)
+- `vo.repair` (vo.repair.1.ogg)
+- `vo.repair` (vo.repair.2.ogg)
+- `vo.healed` (vo.healed.0.ogg)
+- `vo.healed` (vo.healed.1.ogg)
+- `vo.repaired` (vo.repaired.0.ogg)
+- `vo.repaired` (vo.repaired.1.ogg)
+- `vo.garrison` (vo.garrison.0.ogg)
+- `vo.garrison` (vo.garrison.1.ogg)
+- `vo.garrison` (vo.garrison.2.ogg)
+- `vo.garrison` (vo.garrison.3.ogg)
+- `vo.leave` (vo.leave.0.ogg)
+- `vo.leave` (vo.leave.1.ogg)
+- `vo.leave` (vo.leave.2.ogg)
+- `vo.hold_fire` (vo.hold_fire.0.ogg)
+- `vo.hold_fire` (vo.hold_fire.1.ogg)
+- `vo.hold_fire` (vo.hold_fire.2.ogg)
+- `vo.guard` (vo.guard.0.ogg)
+- `vo.guard` (vo.guard.1.ogg)
+- `vo.patrol` (vo.patrol.0.ogg)
+- `vo.patrol` (vo.patrol.1.ogg)
+- `vo.run` (vo.run.0.ogg)
+- `vo.run` (vo.run.1.ogg)
+- `vo.run` (vo.run.2.ogg)
+- `vo.run` (vo.run.3.ogg)
+- `vo.unload_at` (vo.unload_at.0.ogg)
+- `vo.unload_at` (vo.unload_at.1.ogg)
+- `vo.unload_at` (vo.unload_at.2.ogg)
+- `vo.unload_at` (vo.unload_at.3.ogg)
+- `vo.supply_drop` (vo.supply_drop.0.ogg)
+- `vo.supply_drop` (vo.supply_drop.1.ogg)
+- `vo.supply_drop` (vo.supply_drop.2.ogg)
+- `vo.supply_drop` (vo.supply_drop.3.ogg)
+- `vo.spied` (vo.spied.0.ogg)
+- `vo.spied` (vo.spied.1.ogg)
+
+## Synthesised here (our own, CC0: tools/extract/zombie_sounds.py)
+
+`sfx.zombie_groan`, `sfx.zombie_claw`, `sfx.zombie_rise`, `sfx.acid_spray`, `sfx.blower_burst`
+
+## Not yet replaced
+
+None: no sound from the original Army Men (1998) is left.
+
+Borrowing another hook's sound till they have their own: `music.last_stand` (music.battle).

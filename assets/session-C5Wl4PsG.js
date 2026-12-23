@@ -1,0 +1,1 @@
+import{ot as e}from"./game-BPdhMjEX.js";export{e as joinBattle};
